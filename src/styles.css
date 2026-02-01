@@ -1,0 +1,40 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.app {
+  max-width: 600px;
+  margin: auto;
+}
+
+.chatbox {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.msg {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.user {
+  background: #dcf8c6;
+  text-align: right;
+}
+
+.assistant {
+  background: #eee;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+}
+
+button {
+  width: 18%;
+  padding: 10px;
+}
